@@ -39,8 +39,8 @@ $footer-fg: #ffffff;
 
 html, body { overflow-x: clip; }
 
-// Header: white, frosted, with the Bioconductor gradient strip on top
-#quarto-header { border-top: 5px solid; border-image: $brand-gradient 1; }
+// Header: white, frosted, with the brand-colour stripe on top
+#quarto-header { border-top: 7px solid; border-image: $brand-stripe 1; }
 .navbar { background: rgba(255,255,255,.85) !important; backdrop-filter: saturate(160%) blur(14px); box-shadow: 0 1px 0 rgba(0,0,0,.05); }
 .navbar-brand img { max-height: 38px; }
 .navbar-title { font-weight: 700; }
